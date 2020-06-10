@@ -16,7 +16,7 @@
 > 1.2. [Capture.ini 파일 설정](https://github.com/codefoolosopher/Capture_CIS/wiki/1.2.Capture.ini-%ED%8C%8C%EC%9D%BC-%EC%84%A4%EC%A0%95)
 
 
-**2. MS-SQL설치
+**2. MS-SQL설치**
 > 2.1. Window Server(Window Server 2016)
 >
 > 2.2. Linux Server(RHEL7)
