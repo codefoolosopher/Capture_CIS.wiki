@@ -1,0 +1,1 @@
+`2020 Cadence/NineplutIT Inc., All Right Reserved.`
