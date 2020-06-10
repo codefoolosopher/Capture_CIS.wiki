@@ -3,11 +3,14 @@
 [![Header3](https://img.shields.io/badge/Cadence-Support-blueviolet)](https://support.cadence.com)
 ### Synopsys
 - 본 WIKI 페이지는 Cadence사의 Capture CIS와 MSSQL 연동하는 방법에 관한 메뉴얼 입니다.
-> 메뉴얼 작성 기준 Capture CIS 및 MS-SQL버전
->
+- 메뉴얼 작성 기준 Capture CIS 및 MS-SQL버전
 > **Capture CIS version**: `17.4`
 >
 > **MSSQL Version**: `14.0.3294`
+>
+> - 현재 페이지의 항목에 대한 문제점 지적이나 수정 및 증보요청은 `sawoo@npit.co.kr(02-6123-3349)`로 문의해 주시길 바랍니다.
+>
+
 ***
 ### Table of Contents
 ***
