@@ -35,4 +35,5 @@
 
 **4. Capture CIS 클라이언트 구성**
 > [4.1. ODBC Data source구성](https://github.com/codefoolosopher/Capture_CIS/wiki/4.1.-ODBC-Data-source%EA%B5%AC%EC%84%B1)
-> [4.2. CIS configuration]()
+> 
+> [4.2. CIS configuration](https://github.com/codefoolosopher/Capture_CIS/wiki/4.2.CIS-Configuration)
