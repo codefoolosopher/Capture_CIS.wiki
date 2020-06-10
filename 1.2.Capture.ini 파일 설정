@@ -1,0 +1,11 @@
+**`Capture.ini`파일 설정**
+- Capture.ini 파일을 CDS_SITE상에서 공유하여 DB연동을 포함한 공통의 설정을 공유한다.
+
+>1. 로컬의 `C:\SPB_Data\cdssetup\OrCAD_Capture\17.4.0`에서 `Capture.ini`파일을 복사하여 `CDS_SITE` 경로에 복사한다.
+>
+>2. 메모장이나 에디터 프로그램을 이용하여 해당 파일을 다음과 같이 수정한다(예시)
+> ![cssite_2](./PICS/CDS_SITE/cdssite_2.PNG)
+> - [Allegro Footprint]: CDS_SITE에서 설정된 PCB심볼과 패드가 담긴 디렉토리를 순서대로 명시한다.
+> - [Part Library Directories]: CDS_SITE에서 설정된 Capture Schematic의 Part Symbol이 담김 디렉토리를 명시한다.
+> -[CIS Browse Directories]: CDS_SITE에서 데이터시트가 담긴 디렉토리를 명시한다.
+
