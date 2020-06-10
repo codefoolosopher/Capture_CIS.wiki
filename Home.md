@@ -1,8 +1,8 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FTeam-Neighborhood%2FI-want-to-study-Data-Science%2F)](https://hits.seeyoufarm.com)
 [![Header2](https://img.shields.io/badge/NPEDU-OpenHardWare__ICEDU-lightgrey)](http://openhardware.co.kr)
 [![Header3](https://img.shields.io/badge/Cadence-Support-blueviolet)](https://support.cadence.com)
-***
 #### 본 WIKI 페이지는 Cadence사의 Capture CIS와 MSSQL 연동하는 방법에 관한 메뉴얼 입니다.
+> 메뉴얼 작성 기준 Capture CIS 및 MS-SQL버전
 > **Capture CIS version**: `17.4`
 >
 > **MSSQL Version**: `14.0.3294`
