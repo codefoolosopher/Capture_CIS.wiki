@@ -13,7 +13,7 @@
 
 
 ***
-### Table of Contents
+### Table of Contents::Configuration Manual
 ***
 **1. CDS_SITE구축**
 > 1.1. [CDS_SITE 설정](https://github.com/codefoolosopher/Capture_CIS/wiki/1.1.-CDS_SITE%EC%84%A4%EC%A0%95)
