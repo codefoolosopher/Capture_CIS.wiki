@@ -3,6 +3,7 @@
 [![Header3](https://img.shields.io/badge/Cadence-Support-blueviolet)](https://support.cadence.com)
 #### 본 WIKI 페이지는 Cadence사의 Capture CIS와 MSSQL 연동하는 방법에 관한 메뉴얼 입니다.
 > 메뉴얼 작성 기준 Capture CIS 및 MS-SQL버전
+>
 > **Capture CIS version**: `17.4`
 >
 > **MSSQL Version**: `14.0.3294`
@@ -13,4 +14,12 @@
 > 1.1. [CDS_SITE 설정](https://github.com/codefoolosopher/Capture_CIS/wiki/1.1.-CDS_SITE%EC%84%A4%EC%A0%95)
 >
 > 1.2. [Capture.ini 파일 설정](https://github.com/codefoolosopher/Capture_CIS/wiki/1.2.Capture.ini-%ED%8C%8C%EC%9D%BC-%EC%84%A4%EC%A0%95)
+
+
+**2. MS-SQL설치
+> 2.1. Window Server(Window Server 2016)
+>
+> 2.2. Linux Server(RHEL7)
+>
+> 2.3. SSMS(SQL Server Management Studio) 설치
 
