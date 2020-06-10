@@ -25,5 +25,5 @@
 > [2.3. SSMS(SQL Server Management Studio) 설치](https://github.com/codefoolosopher/Capture_CIS/wiki/2.3.SSMS(SQL-Server-Management-Studio)%EC%84%A4%EC%B9%98)
 
 
-**[3. PartDB구축]** (https://github.com/codefoolosopher/Capture_CIS/wiki/3.%ED%8C%8C%ED%8A%B8-DB%EA%B5%AC%EC%B6%95)
+[ **3. PartDB구축** ](https://github.com/codefoolosopher/Capture_CIS/wiki/3.%ED%8C%8C%ED%8A%B8-DB%EA%B5%AC%EC%B6%95)
 >
