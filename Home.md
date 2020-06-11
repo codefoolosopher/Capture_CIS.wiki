@@ -38,3 +38,5 @@
 > [4.1. ODBC Data source구성](https://github.com/codefoolosopher/Capture_CIS/wiki/4.1.-ODBC-Data-source%EA%B5%AC%EC%84%B1)
 > 
 > [4.2. CIS configuration](https://github.com/codefoolosopher/Capture_CIS/wiki/4.2.CIS-Configuration)
+
+**ETC. SQlite 이용한 DB구축**
