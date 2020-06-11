@@ -39,4 +39,3 @@
 > 
 > [4.2. CIS configuration](https://github.com/codefoolosopher/Capture_CIS/wiki/4.2.CIS-Configuration)
 
-**ETC. SQlite 이용한 DB구축**
