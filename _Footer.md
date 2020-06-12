@@ -1,1 +1,1 @@
-`2020 Cadence/NineplusIT Co.LTD., All Right Reserved.`
+`2020 Cadence/NineplusIT Co.LTD., All Rights Reserved.`
